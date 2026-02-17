@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Node dependencies and logs
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Environment files
+.env
+
+# Nested repositories
+Trimester-3-Web-dev-Group-B/
+new_class/Trimester-3-Web-dev-Group-B/

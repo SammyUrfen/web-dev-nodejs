@@ -1,0 +1,13 @@
+html {
+  padding: 0%;
+  margin: 0%;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120vh;
+  margin-top: 7vh;
+  background-color: beige;
+}
